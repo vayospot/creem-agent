@@ -1,0 +1,25 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependency directories
+node_modules/
+
+# TypeScript
+dist/
+*.tsbuildinfo
+
+# Environmental variables
+.env
+
+# Agent State
+.clinerules
+memory-bank
+
+# IDEs
+.vscode/
+.DS_Store
+
+# Testing
+coverage/
